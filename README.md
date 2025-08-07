@@ -62,5 +62,5 @@ Esta información es clave para la planificación comercial y toma de decisiones
 ## 👥 Integrantes del grupo
 
 - Yasmin Ohana (GitHub: [@yasohana123](https://github.com/yasohana123))
-- Serena Cervio
+- Serena Cervio (GitHub: [@serenacervio](https://github.com/serenacervio))
 - Dante Tosoratti (GitHub: [@DTosoratti](https://github.com/DTosoratti))
